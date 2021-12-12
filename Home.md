@@ -5,5 +5,5 @@ Welcome to the iotgateway wiki!
 4. 解压release包，运行IoTGateway.exe
 5. 访问[iotgateway](http://localhost:518/)后台
 6. 用户名 admin,密码 000000
-7. 准备Modbus![设备](images/0.准备一个modsim 或者modbus tcp设备.png)
-
+7. 打开发布文件路径下的ReadMe文件夹，按照顺序添加设备进行采集
+8. 有问题提Issue，谢谢
