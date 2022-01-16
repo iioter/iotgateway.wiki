@@ -1,10 +1,11 @@
 # 运行
-## windows运行：
-1. [下载Releasev0.04](https://github.com/iioter/iotgateway/releases/download/v0.04/iotgateway-winx64-v0.04.rar)发布版本
+## windows(linux)运行：
+1. [下载Releasev0.1.0](https://github.com/iioter/iotgateway/releases/download/v0.1.0/iotgateway-v0.1.0.rar)发布版本
 2. [下载.net5](https://dotnet.microsoft.com/en-us/download/dotnet/5.0) sdk或runtime
 3. 安装.net5 
-4. 解压release包，运行IoTGateway.exe
+4. 解压release包，windows运行IoTGateway.exe,linux运行dotnet IoTGateway.dll
 5. 访问[iotgateway](http://localhost:518/)后台：http://localhost:518
+6. 用户名admin，密码000000
 
 ## linux/amd64,win/amd64 docker运行(官方仓)
 1. docker run -d -p 518:518 -p 1888:1888 -p 62541:62541 --name iotgateway --restart always 15261671110/iotgateway
