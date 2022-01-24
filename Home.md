@@ -1,8 +1,8 @@
 # 运行
 ## windows(linux)运行：
-1. [下载Releasev0.1.0](https://github.com/iioter/iotgateway/releases/download/v0.1.0/iotgateway-v0.1.0.rar)发布版本
-2. [下载.net5](https://dotnet.microsoft.com/en-us/download/dotnet/5.0) sdk或runtime
-3. 安装.net5 
+1. [下载Releasev0.2.0](https://github.com/iioter/iotgateway/releases/download/v0.2.0/iotgateway-v0.2.0.zip)发布版本
+2. [下载.net6](https://dotnet.microsoft.com/en-us/download/dotnet/6.0) sdk或runtime
+3. 安装.net6 
 4. 解压release包，windows运行IoTGateway.exe,linux运行dotnet IoTGateway.dll
 5. 访问[iotgateway](http://localhost:518/)后台：http://localhost:518
 6. 用户名admin，密码000000
