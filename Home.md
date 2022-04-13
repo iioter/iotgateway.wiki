@@ -1,6 +1,11 @@
+# iotgateway 
+## [iotgateway在线体验](http://42.193.160.84:518/)访问：http://42.193.160.84:518/
+## [iotgateway教程文档](http://iotgateway.net/)访问：http://iotgateway.net/
+## github地址:[iotgateway](https://github.com/iioter/iotgateway/) https://github.com/iioter/iotgateway
+## gitee地址:[iotgateway](https://gitee.com/iioter/iotgateway/) https://gitee.com/iioter/iotgateway
 # 运行
 ## windows(linux)运行：
-1. [下载Releasev0.3.0](https://github.com/iioter/iotgateway/releases/download/v0.3.0/iotgateway-v0.3.0.zip)发布版本
+1. [下载Releasev0.4.0](https://github.com/iioter/iotgateway/releases/download/v0.4.0/iotgateway-v0.4.0.zip)发布版本
 2. [下载.net6](https://dotnet.microsoft.com/en-us/download/dotnet/6.0) sdk或runtime
 3. 安装.net6 
 4. 解压release包，windows运行IoTGateway.exe,linux运行dotnet IoTGateway.dll
