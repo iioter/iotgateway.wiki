@@ -14,15 +14,15 @@
 ## linux/amd64,win/amd64 docker运行(官方仓)
 1. docker run -d -p 518:518 -p 1888:1888 -p 62541:62541 -p 503:503 --name iotgateway --restart always 15261671110/iotgateway
 ## linux/amd64,win/amd64 docker运行(阿里仓)
-1. docker pull registry.cn-hangzhou.aliyuncs.com/wanghaidong/iotgateway 
-2. docker tag registry.cn-hangzhou.aliyuncs.com/wanghaidong/iotgateway 15261671110/iotgateway
+1. docker pull registry.cn-hangzhou.aliyuncs.com/iotgateway/iotgateway 
+2. docker tag registry.cn-hangzhou.aliyuncs.com/iotgateway/iotgateway 15261671110/iotgateway
 3. docker run -d -p 518:518 -p 1888:1888 -p 62541:62541 -p 503:503 --name iotgateway --restart always 15261671110/iotgateway
  
 ## linux/arm64 docker运行(官方仓)
 1. docker run -d -p 518:518 -p 1888:1888 -p 62541:62541 -p 503:503 --name iotgateway --restart always 15261671110/iotgateway:arm
 ## linux/arm64 docker运行(阿里仓)
-1. docker pull registry.cn-hangzhou.aliyuncs.com/wanghaidong/iotgateway:arm 
-2. docker tag registry.cn-hangzhou.aliyuncs.com/wanghaidong/iotgateway:arm 15261671110/iotgateway
+1. docker pull registry.cn-hangzhou.aliyuncs.com/iotgateway/iotgateway:arm 
+2. docker tag registry.cn-hangzhou.aliyuncs.com/iotgateway/iotgateway:arm 15261671110/iotgateway
 3. docker run -d -p 518:518 -p 1888:1888 -p 62541:62541 -p 503:503 --name iotgateway --restart always 15261671110/iotgateway
 
 # 登入系统
