@@ -3,7 +3,7 @@
 ## [iotgateway教程文档](http://iotgateway.net/)访问：http://iotgateway.net/
 # 运行
 ## windows主机运行：
-1. [下载Releasev0.9.9](https://github.com/iioter/iotgateway/releases/download/v0.9.9/iotgateway-v0.9.9-win-x64.zip)发布版本
+1. [下载Releasev0.9.9](https://github.com/iioter/iotgateway/releases/download/v0.9.9/iotgateway-v0.9.9-win-x86.zip)发布版本
 2. 解压release包，运行IoTGateway.exe
 ## linux-x64主机运行：
 1. [下载Releasev0.9.9](https://github.com/iioter/iotgateway/releases/download/v0.9.9/iotgateway-v0.9.9-linux-x64.zip)发布版本
