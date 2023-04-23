@@ -1,32 +1,16 @@
 # iotgateway 
 ## [iotgateway在线体验](http://online.iotgateway.net/)访问：http://online.iotgateway.net/
-## [iotgateway教程文档](http://iotgateway.net/)访问：http://iotgateway.net/
-# 运行
-## windows主机运行：
-1. [下载Releasev 1.0.3](https://github.com/iioter/iotgateway/releases/download/v1.0.1/iotgateway-e-v1.0.3-win-x86.zip)发布版本
-2. 解压release包，运行IoTGateway.exe
-## linux-x64主机运行：
-1. [下载Releasev 1.0.3](https://github.com/iioter/iotgateway/releases/download/v1.0.1/iotgateway-e-v1.0.3-linux-x64.zip)发布版本
-2. 解压release包，运行IoTGateway
-## linux-arm主机运行：
-1. [下载Releasev 1.0.3](https://github.com/iioter/iotgateway/releases/download/v1.0.1/iotgateway-e-v1.0.3-linux-arm.zip)发布版本
-2. 解压release包，运行IoTGateway
-## linux-arm64主机运行：
-1. [下载Releasev 1.0.3](https://github.com/iioter/iotgateway/releases/download/v1.0.1/iotgateway-e-v1.0.3-linux-arm64.zip)发布版本
-2. 解压release包，运行IoTGateway
-## linux/amd64,win/amd64 docker运行(官方仓)
-1. docker run -d -p 518:518 -p 1888:1888 -p 62541:62541 -p 503:503 --name iotgateway --restart always 15261671110/iotgateway
-## linux/amd64,win/amd64 docker运行(阿里仓)
-1. docker pull registry.cn-hangzhou.aliyuncs.com/iotgateway/iotgateway 
-2. docker tag registry.cn-hangzhou.aliyuncs.com/iotgateway/iotgateway 15261671110/iotgateway
-3. docker run -d -p 518:518 -p 1888:1888 -p 62541:62541 -p 503:503 --name iotgateway --restart always 15261671110/iotgateway
- 
-## linux/arm64 docker运行(官方仓)
-1. docker run -d -p 518:518 -p 1888:1888 -p 62541:62541 -p 503:503 --name iotgateway --restart always 15261671110/iotgateway:arm
-## linux/arm64 docker运行(阿里仓)
-1. docker pull registry.cn-hangzhou.aliyuncs.com/iotgateway/iotgateway:arm 
-2. docker tag registry.cn-hangzhou.aliyuncs.com/iotgateway/iotgateway:arm 15261671110/iotgateway
-3. docker run -d -p 518:518 -p 1888:1888 -p 62541:62541 -p 503:503 --name iotgateway --restart always 15261671110/iotgateway
+
+## [企业版](http://iotgateway.net/docs/enterprise/intro)访问：http://iotgateway.net/docs/enterprise/intro
+
+# 发行包运行
+[参考地址](http://iotgateway.net/docs/iotgateway-beginner/run/release-run)
+
+# docker运行
+[参考地址](http://iotgateway.net/docs/iotgateway-beginner/run/docker-run)
+
+# 源码运行
+[参考地址](http://iotgateway.net/docs/iotgateway-beginner/run/source-run)
 
 # 登入系统
 1. 访问[iotgateway](http://localhost:518/)后台：http://localhost:518
